@@ -138,3 +138,10 @@ Les fichiers XML suivent le format attendu par le solveur Talos :
 ## 📜 Licence
 
 Projet académique — libre d'utilisation à des fins pédagogiques.
+
+## 🎓 Contexte du projet
+
+Ce projet a été réalisé dans le cadre de la **L2 Informatique**, pour le module **Concepts d’Intelligence Artificielle**.
+
+📅 **Période de réalisation :** de **mars 2025 à mai 2025**.
+
