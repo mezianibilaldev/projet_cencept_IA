@@ -1,0 +1,130 @@
+<instance format="Talos">
+<values>
+<valmatrix id="transitions">
+<data>1 1 2 2 1 2</data>
+<data>1 1 2 3 1 2</data>
+<data>1 1 2 4 1 2</data>
+<data>1 1 3 2 1 3</data>
+<data>1 1 3 3 1 3</data>
+<data>1 1 3 4 1 3</data>
+<data>1 2 1 2 2 1</data>
+<data>1 2 1 3 2 1</data>
+<data>1 2 1 4 2 1</data>
+<data>1 2 3 2 2 3</data>
+<data>1 2 3 3 2 3</data>
+<data>1 2 3 4 2 3</data>
+<data>1 3 1 2 3 1</data>
+<data>1 3 1 3 3 1</data>
+<data>1 3 1 4 3 1</data>
+<data>1 3 2 2 3 2</data>
+<data>1 3 2 3 3 2</data>
+<data>1 3 2 4 3 2</data>
+<data>2 1 2 1 1 2</data>
+<data>2 1 2 3 1 2</data>
+<data>2 1 2 4 1 2</data>
+<data>2 1 3 1 1 3</data>
+<data>2 1 3 3 1 3</data>
+<data>2 1 3 4 1 3</data>
+<data>2 2 1 1 2 1</data>
+<data>2 2 1 3 2 1</data>
+<data>2 2 1 4 2 1</data>
+<data>2 2 3 1 2 3</data>
+<data>2 2 3 3 2 3</data>
+<data>2 2 3 4 2 3</data>
+<data>2 3 1 1 3 1</data>
+<data>2 3 1 3 3 1</data>
+<data>2 3 1 4 3 1</data>
+<data>2 3 2 1 3 2</data>
+<data>2 3 2 3 3 2</data>
+<data>2 3 2 4 3 2</data>
+<data>3 1 2 1 1 2</data>
+<data>3 1 2 2 1 2</data>
+<data>3 1 2 4 1 2</data>
+<data>3 1 3 1 1 3</data>
+<data>3 1 3 2 1 3</data>
+<data>3 1 3 4 1 3</data>
+<data>3 2 1 1 2 1</data>
+<data>3 2 1 2 2 1</data>
+<data>3 2 1 4 2 1</data>
+<data>3 2 3 1 2 3</data>
+<data>3 2 3 2 2 3</data>
+<data>3 2 3 4 2 3</data>
+<data>3 3 1 1 3 1</data>
+<data>3 3 1 2 3 1</data>
+<data>3 3 1 4 3 1</data>
+<data>3 3 2 1 3 2</data>
+<data>3 3 2 2 3 2</data>
+<data>3 3 2 4 3 2</data>
+<data>4 1 2 1 1 2</data>
+<data>4 1 2 2 1 2</data>
+<data>4 1 2 3 1 2</data>
+<data>4 1 3 1 1 3</data>
+<data>4 1 3 2 1 3</data>
+<data>4 1 3 3 1 3</data>
+<data>4 2 1 1 2 1</data>
+<data>4 2 1 2 2 1</data>
+<data>4 2 1 3 2 1</data>
+<data>4 2 3 1 2 3</data>
+<data>4 2 3 2 2 3</data>
+<data>4 2 3 3 2 3</data>
+<data>4 3 1 1 3 1</data>
+<data>4 3 1 2 3 1</data>
+<data>4 3 1 3 3 1</data>
+<data>4 3 2 1 3 2</data>
+<data>4 3 2 2 3 2</data>
+<data>4 3 2 3 3 2</data>
+<data>1 1 2 2 2 2</data>
+<data>1 1 2 3 3 2</data>
+<data>1 1 2 4 4 2</data>
+<data>1 1 3 2 2 3</data>
+<data>1 1 3 3 3 3</data>
+<data>1 1 3 4 4 3</data>
+<data>2 2 1 1 1 1</data>
+<data>2 2 1 3 3 1</data>
+<data>2 2 1 4 4 1</data>
+<data>2 2 3 1 1 3</data>
+<data>2 2 3 3 3 3</data>
+<data>2 2 3 4 4 3</data>
+<data>3 3 1 1 1 1</data>
+<data>3 3 1 2 2 1</data>
+<data>3 3 1 4 4 1</data>
+<data>3 3 2 1 1 2</data>
+<data>3 3 2 2 2 2</data>
+<data>3 3 2 4 4 2</data>
+<data>1 2 1 2 2 2</data>
+<data>1 2 1 3 2 3</data>
+<data>1 2 1 4 2 4</data>
+<data>1 3 1 2 3 2</data>
+<data>1 3 1 3 3 3</data>
+<data>1 3 1 4 3 4</data>
+<data>2 1 2 1 1 1</data>
+<data>2 1 2 3 1 3</data>
+<data>2 1 2 4 1 4</data>
+<data>2 3 2 1 3 1</data>
+<data>2 3 2 3 3 3</data>
+<data>2 3 2 4 3 4</data>
+<data>3 1 3 1 1 1</data>
+<data>3 1 3 2 1 2</data>
+<data>3 1 3 4 1 4</data>
+<data>3 2 3 1 2 1</data>
+<data>3 2 3 2 2 2</data>
+<data>3 2 3 4 2 4</data>
+</valmatrix>
+</values>
+<variables>
+<var id="iC">4</var>
+<var id="iA">1</var>
+<var id="iB">2</var>
+<var id="fC">4</var>
+<var id="fA">2</var>
+<var id="fB">1</var>
+<var id="C" type="int extensional">1 2 3 4</var>
+<var id="A" type="int extensional">1 2 3</var>
+<var id="B" type="int extensional">1 2 3</var>
+</variables>
+<variables>
+<vararray id="state">C A B</vararray>
+<vararray id="initial">iC iA iB</vararray>
+<vararray id="final">fC fA fB</vararray>
+</variables>
+</instance>

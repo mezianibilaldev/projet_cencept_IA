@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<instance format="Talos">
+  <values>
+    <valmatrix id="transitions">
+      <!-- Toutes les transitions valides (20 mouvements élémentaires) -->
+      <data>1 1 1 1  1 0 1 0</data>  <!-- Emmener la chèvre -->
+      <data>1 1 0 1  0 1 0 0</data>  <!-- Emmener le loup -->
+      <data>1 1 0 1  1 0 0 0</data>  <!-- Emmener la salade -->
+      <data>1 0 1 1  1 0 1 0</data>  <!-- Ramener la chèvre -->
+      <data>1 0 1 1  0 0 1 0</data>  <!-- Ramener le loup -->
+      <data>1 0 1 1  1 0 0 0</data>  <!-- Ramener la salade -->
+      <data>1 0 1 0  1 0 1 1</data>  <!-- Traversée vide -->
+      <data>1 0 1 0  1 1 1 1</data>  <!-- Traversée vide inverse -->
+      <data>1 0 0 0  1 1 0 1</data>  <!-- Emmener la chèvre -->
+      <data>1 0 0 0  1 0 1 1</data>  <!-- Ramener chèvre -->
+      <data>0 1 1 1  0 0 1 0</data>  <!-- Emmener la salade -->
+      <data>0 1 1 1  0 1 0 0</data>  <!-- Ramener salade -->
+      <data>0 1 0 1  0 1 0 0</data>  <!-- Emmener le loup -->
+      <data>0 1 0 1  0 0 0 0</data>  <!-- Traversée vide -->
+      <data>0 1 0 0  0 1 0 1</data>  <!-- Emmener la chèvre -->
+      <data>0 1 0 0  1 1 0 1</data>  <!-- Ramener chèvre -->
+      <data>0 1 0 0  0 1 1 1</data>  <!-- Emmener la salade -->
+      <data>0 0 1 0  1 0 1 1</data>  <!-- Ramener salade -->
+      <data>0 0 1 0  0 1 1 1</data>  <!-- Emmener le loup -->
+      <data>0 0 0 0  0 1 0 1</data>  <!-- Traversée vide finale -->
+    </valmatrix>
+  </values>
+
+  <variables>
+    <!-- état initial = (L=1, C=1, S=1, B=1) -->
+    <var id="iL">1</var>
+    <var id="iC">1</var>
+    <var id="iS">1</var>
+    <var id="iB">1</var>
+    <!-- état final   = (L=0, C=0, S=0, B=0) -->
+    <var id="fL">0</var>
+    <var id="fC">0</var>
+    <var id="fS">0</var>
+    <var id="fB">0</var>
+
+    <!-- domaines des variables d’état -->
+    <var id="L" type="int extensional">0 1</var>
+    <var id="C" type="int extensional">0 1</var>
+    <var id="S" type="int extensional">0 1</var>
+    <var id="B" type="int extensional">0 1</var>
+  </variables>
+
+  <variables>
+    <vararray id="state">L C S B</vararray>
+    <vararray id="initial">iL iC iS iB</vararray>
+    <vararray id="final">fL fC fS fB</vararray>
+  </variables>
+</instance>
+
+
+
+
+
+
+
